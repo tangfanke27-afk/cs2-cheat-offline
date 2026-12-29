@@ -1,0 +1,25 @@
+OFFLINE VERSION - WHAT WAS CHANGED
+==================================
+Based on tiansongyu/cs2_cheat (main branch zip, 9 December 2026).
+See LICENSE for the original project's licence.
+
+Removed:
+- Web Radar server (the web link) and the bundled CivetWeb web server
+- Public Relay (internet sharing) and its server code
+- The offset update script and GitHub workflow files
+- Docker, test and web page source files
+- The "Open Radar" button and all link opening
+- The Windows networking libraries (Ws2_32, Winhttp) from the project file
+
+Kept:
+- The overlay, the on-screen map and local recording to a file
+
+Not changed:
+- It still asks for administrator rights
+- It can still read the game's memory
+- Aimbot, triggerbot and the optional memory-write switch
+- It does NOT protect you from a VAC ban. The original author says to use it
+  only offline with CS2 started using -insecure, never on VAC servers.
+
+The README files are the originals, so parts about Web Radar, Relay, Docker
+and building with Node.js no longer apply.
